@@ -45,7 +45,7 @@
 
 import {  Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
-import { AuthProvider } from "./components/AuthContext";
+// import { AuthProvider } from "./components/AuthContext";
 import "./index.css";
 
 function App() {
