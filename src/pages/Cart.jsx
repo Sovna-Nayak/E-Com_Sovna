@@ -1,4 +1,4 @@
-import { useCart } from "../context/CartContext";
+import { useCart } from "../components/CartContext";
 
 const Cart = () => {
   const { cart } = useCart();

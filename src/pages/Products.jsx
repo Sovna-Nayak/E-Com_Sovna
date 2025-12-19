@@ -1,7 +1,7 @@
 import { useState } from "react";
-import productsData from "../data/products";
-import ProductCard from "../components/product/ProductCard";
-import ProductFilter from "../components/product/ProductFilter";
+import {products} from "../components/product";
+import ProductCard from "./ProductCard";
+import ProductFilter from "./ProductFilter";
 
 const Products = () => {
   const [filters, setFilters] = useState({

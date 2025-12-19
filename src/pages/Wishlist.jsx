@@ -1,4 +1,4 @@
-import { useWishlist } from "../context/WishlistContext";
+import { useWishlist } from "../components/WishlistContext";
 import { Link } from "react-router-dom";
 
 const Wishlist = () => {
@@ -36,3 +36,4 @@ const Wishlist = () => {
 };
 
 export default Wishlist;
+
