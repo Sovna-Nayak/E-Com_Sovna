@@ -13,10 +13,9 @@ import {
   Facebook,
   Instagram,
   Twitter,
-  Link,
 } from "lucide-react";
 import { useState } from "react";
-
+import { Link } from "react-router-dom"
 const products = [
   {
     id: 1,
@@ -93,11 +92,11 @@ const Home = () => {
           <h1 className="text-2xl font-bold text-pink-600">FashionStyle</h1>
 
           <div className="hidden md:flex items-center space-x-8">
-                 <a href="#" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Home</a>
-                 <a href="#" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Products</a>
-                 <a href="#" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Categories</a>
-                 <a href="#" className="text-gray-700 hover:text-red-600 font-medium transition-colors">New Arrivals</a>
-                 <a href="#" className="text-gray-700 hover:text-red-600 font-medium transition-colors">Sale</a>
+                 <Link to ="/" className="block py-2 text-gray-700 hover:text-red-600">Home</Link>
+              <Link to ="/products" className="block py-2 text-gray-700 hover:text-red-600">Products</Link>
+              <Link to ="/categories" className="block py-2 text-gray-700 hover:text-red-600">Categories</Link>
+              <Link to ="/new-arrivals" className="block py-2 text-gray-700 hover:text-red-600">New Arrivals</Link>
+             <Link to ="/sale" className="block py-2 text-gray-700 hover:text-red-600">Sale</Link>
                </div>
 
                <div className="flex items-center space-x-6">
@@ -141,11 +140,11 @@ const Home = () => {
         {isMenuOpen && (
           <div className="md:hidden bg-blue border-t">
             <div className="px-4 py-3 space-y-3">
-              <a href="#" className="block py-2 text-gray-700 hover:text-red-600">Home</a>
-              <a href="#" className="block py-2 text-gray-700 hover:text-red-600">Products</a>
-              <a href="#" className="block py-2 text-gray-700 hover:text-red-600">Categories</a>
-              <a href="#" className="block py-2 text-gray-700 hover:text-red-600">New Arrivals</a>
-              <a href="#" className="block py-2 text-gray-700 hover:text-red-600">Sale</a>
+              <Link to ="/" className="block py-2 text-gray-700 hover:text-red-600">Home</Link>
+              <Link to ="/products" className="block py-2 text-gray-700 hover:text-red-600">Products</Link>
+              <Link to ="/categories" className="block py-2 text-gray-700 hover:text-red-600">Categories</Link>
+              <Link to ="/new-arrivals" className="block py-2 text-gray-700 hover:text-red-600">New Arrivals</Link>
+             <Link to ="/sale" className="block py-2 text-gray-700 hover:text-red-600">Sale</Link>
             </div>
           </div>
         )}
