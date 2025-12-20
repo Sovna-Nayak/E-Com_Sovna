@@ -22,15 +22,17 @@ const Footer = () => {
               Your one-stop destination for trendy and affordable fashion.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="text-gray-400 hover:text-white">
+              {/* <a href="#" className="text-gray-400 hover:text-white">
                 <Facebook className="w-5 h-5" />
               </a>
               <a href="#" className="text-gray-400 hover:text-white">
                 <Twitter className="w-5 h-5" />
               </a>
-              <a href="#" className="text-gray-400 hover:text-white">
                 <Instagram className="w-5 h-5" />
-              </a>
+              </a> */}
+              <Link to="/" className="text-gray-400 hover:text-white w-5 h-5 ">Facebook</Link>
+              <Link to="/" className="text-gray-400 hover:text-white w-5 h-5">Instagram</Link>
+              <Link to="/" className="text-gray-400 hover:text-white w-5 h-5">Twitter</Link>
             </div>
           </div>
 

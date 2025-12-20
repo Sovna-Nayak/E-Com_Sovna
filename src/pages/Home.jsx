@@ -13,6 +13,7 @@ import {
   Facebook,
   Instagram,
   Twitter,
+  Link,
 } from "lucide-react";
 import { useState } from "react";
 
@@ -346,35 +347,29 @@ const Home = () => {
             <div>
               <h4 className="text-lg font-bold mb-6">Quick Links</h4>
               <ul className="space-y-3">
-                <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Home</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Shop</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-white transition-colors">About Us</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Contact</a></li>
+                <Link to ="/" className="text-gray-400 hover:text-white transition-colors">Home</Link>
+                <Link to ="/shop" className="text-gray-400 hover:text-white transition-colors">Shop</Link>
+                <Link to ="/about us" className="text-gray-400 hover:text-white transition-colors">About Us</Link>
+                <Link to ="/contact" className="text-gray-400 hover:text-white transition-colors">Contact</Link>
               </ul>
             </div>
             
             <div>
               <h4 className="text-lg font-bold mb-6">Customer Service</h4>
               <ul className="space-y-3">
-                <li><a href="#" className="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Shipping Policy</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Returns</a></li>
-                <li><a href="#" className="text-gray-400 hover:text-white transition-colors">Size Guide</a></li>
+                <Link to ="/" className="text-gray-400 hover:text-white transition-colors">FAQ</Link>
+                <Link to ="/shipping policy" className="text-gray-400 hover:text-white transition-colors">Shipping Policy</Link>
+                <Link to="/return" className="text-gray-400 hover:text-white transition-colors">Returns</Link>
+                <Link to="/size guide" className="text-gray-400 hover:text-white transition-colors">Size Guide</Link>
               </ul>
             </div>
             
             <div>
               <h4 className="text-lg font-bold mb-6">Connect With Us</h4>
               <div className="flex space-x-4 mb-6">
-                <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-red-600 transition-colors">
-                  <Facebook className="w-5 h-5" />
-                </a>
-                <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-red-600 transition-colors">
-                  <Instagram className="w-5 h-5" />
-                </a>
-                <a href="#" className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-red-600 transition-colors">
-                  <Twitter className="w-5 h-5" />
-                </a>
+                <Link to="/" className="text-gray-700 hover:text-red-600">Facebook</Link>
+                <Link to="/instagram" className="text-gray-700 hover:text-red-600">Instagram</Link>
+                <Link to="/twitter" className="text-gray-700 hover:text-red-600">Twitter</Link>
               </div>
               <p className="text-gray-400">support@fashionstore.com</p>
             </div>
